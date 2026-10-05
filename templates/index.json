@@ -59,6 +59,7 @@
     },
     "featured_collection_j3kgqD": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "Featured Collection",
       "settings": {
         "subheading": "Couture Collection",
@@ -71,6 +72,7 @@
     },
     "featured_collection_r9Wj9j": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "Featured Collection",
       "settings": {
         "subheading": "Couture Collection",
@@ -83,6 +85,7 @@
     },
     "featured_collection_NxVkD4": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "Featured Collection",
       "settings": {
         "subheading": "Couture Collection",
