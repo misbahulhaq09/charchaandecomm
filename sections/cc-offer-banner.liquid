@@ -1,0 +1,14 @@
+<div style="background:linear-gradient(90deg,#c0392b,#e74c3c);color:#fff;text-align:center;padding:12px;border-radius:8px;margin-bottom:12px;">
+  <div style="font-size:20px;font-weight:800;letter-spacing:.5px;">🔥 BUMPER OFFER — BIG DISCOUNT 🔥</div>
+  <div style="font-size:16px;margin-top:4px;">Bandhej Saree sirf <b>₹1,299</b> <span style="text-decoration:line-through;opacity:.8;">₹2,499</span> — 48% OFF</div>
+  <div style="font-size:15px;margin-top:6px;">⏰ Offer khatm hone me bacha hai: <span id="cc-timer" style="font-weight:800;font-size:18px;">06:00:00</span> — Jaldi karo, stock sirf 1 hai!</div>
+</div>
+<script>
+    (function(){var KEY='cc_offer_end_v1';var end=parseInt(localStorage.getItem(KEY)||'0',10);var now=Date.now();if(!end||end<now){end=now+6*60*60*1000;localStorage.setItem(KEY,String(end));}function pad(n){return (n<10?'0':'')+n;}function tick(){var d=end-Date.now();if(d<0)d=0;var h=Math.floor(d/3600000),m=Math.floor(d%3600000/60000),s=Math.floor(d%60000/1000);var el=document.getElementById('cc-timer');if(el)el.textContent=pad(h)+':'+pad(m)+':'+pad(s);}tick();setInterval(tick,1000);})();
+    </script>
+    {% schema %}
+    {
+          "name": "CC Offer Banner",
+            "settings": []
+    }
+    {% endschema %}
