@@ -9,12 +9,17 @@
  */
 {
   "sections": {
-    "main": {
+    "cc_offer_banner": {
+      "type": "cc-offer-banner",
+      "settings": {}
+      },
+      "main": {
       "type": "main-product",
       "settings": {}
     }
   },
   "order": [
+    "cc_offer_banner",
     "main"
   ]
 }
